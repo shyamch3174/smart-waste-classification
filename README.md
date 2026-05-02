@@ -50,3 +50,4 @@ Open your web browser and navigate to the provided URL (usually http://localhost
 - [Streamlit Documentation](https://docs.streamlit.io/)
 - [YOLO Documentation](https://github.com/ultralytics/yolov5)
 
+"# smart-waste-classification" 
