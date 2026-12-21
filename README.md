@@ -51,3 +51,4 @@ Open your web browser and navigate to the provided URL (usually http://localhost
 - [YOLO Documentation](https://github.com/ultralytics/yolov5)
 
 "# smart-waste-classification" 
+"# smart-waste-classification" 
